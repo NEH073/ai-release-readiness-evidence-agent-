@@ -2,9 +2,9 @@
 
 [![Tests](https://github.com/NEH073/ai-release-readiness-evidence-agent-/actions/workflows/tests.yml/badge.svg)](https://github.com/NEH073/ai-release-readiness-evidence-agent-/actions/workflows/tests.yml)
 
-An AI-powered Jira Release Evidence Agent developed for The Yellow Network AI Engineer Assessment.
+An evidence-grounded Jira release assessment agent built for an AI engineering assessment. It investigates requirements, distinguishes confirmed failures from insufficient evidence, and produces an auditable report. It does not deploy or modify a software release.
 
-The agent investigates software release requirements using Jira evidence, evaluates linked issues and comments against a target release configuration, and generates an evidence-based release-readiness report.
+The agent investigates software release requirements using Jira issues, comments, and linked work items, evaluates the available evidence against a target release configuration, and generates a release-readiness report.
 
 ## 1. Technology Stack
 
