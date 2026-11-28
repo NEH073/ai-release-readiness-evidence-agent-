@@ -1,6 +1,5 @@
 # AI-Powered Release Readiness & Evidence Agent
 
-[![Tests](https://github.com/NEH073/ai-release-readiness-evidence-agent-/actions/workflows/tests.yml/badge.svg)](https://github.com/NEH073/ai-release-readiness-evidence-agent-/actions/workflows/tests.yml)
 
 An evidence-grounded Jira release assessment agent built for an AI engineering assessment. It investigates requirements, distinguishes confirmed failures from insufficient evidence, and produces an auditable report. It does not deploy or modify a software release.
 
@@ -112,9 +111,6 @@ tyn-release-agent/
 |-- reports/
 |   |-- assessment_R2.4.md
 |   |-- issue_mapping.json
-|-- .github/
-|   |-- workflows/
-|       |-- tests.yml
 |-- src/
 |   |-- import_jira.py
 |   |-- test_import_jira.py
